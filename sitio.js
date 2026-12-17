@@ -152,7 +152,7 @@
         { src: 'assets/GIF plataforma 1.gif', cap: 'Gestión de clientes y proyectos', alt: 'Demostración de la gestión de clientes y proyectos en la plataforma' },
         { src: 'assets/GIF plataforma 2.gif', cap: 'Seguimiento de servicios', alt: 'Demostración del seguimiento de servicios en la plataforma' },
         { src: 'assets/GIF plataforma 3.gif', cap: 'Control y reportes', alt: 'Demostración del control y reportes en la plataforma' }
-      ], demoBtn: true
+      ]
     },
     {
       id: 'procurement-hotelero', cat: 'platforms', cliente: 'HPG International', sector: 'Compras y logística hotelera',
@@ -251,7 +251,6 @@
           '<div class="res" style="margin-top:0;"><h4 class="eyebrow">El resultado</h4><div class="res-list">' +
             c.resultados.map(function (t) { return '<p class="res-item"><i>→</i>' + esc(t) + '</p>'; }).join('') +
           '</div></div>' +
-          (c.demoBtn ? '<a href="#demo" class="btn-demo" onclick="document.getElementById(\'casoClose\').click()">Ver video demostrativo de la plataforma</a>' : '') +
           (c.webLink ? '<a href="' + c.webLink + '" target="_blank" rel="noopener noreferrer" class="btn-demo" style="background:var(--delta);color:#fff;margin-top:1rem">Ver página web →</a>' : '') +
         '</div>' +
         '<div class="case-right">' + ev + '</div>' +
@@ -312,7 +311,7 @@
         ['Seguimiento en vivo', 'avance de cada servicio'],
         ['Acceso multiusuario', 'desde cualquier dispositivo']
       ],
-      caso: 'platforms', casoLabel: 'Ver el caso de la consultora', demoBtn: true
+      caso: 'platforms', casoLabel: 'Ver el caso de la consultora'
     }
   ];
 
@@ -340,7 +339,6 @@
       }).join('') + '</ul>' +
       '<div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:2rem">' +
         '<a class="svc-prueba" style="margin-top:0" href="#caso" data-caso="' + v.caso + '">' + esc(v.casoLabel) + ' →</a>' +
-        (v.demoBtn ? '<a class="btn-demo" style="margin-top:0" href="#demo">Ver video demostrativo de la plataforma</a>' : '') +
       '</div>';
 
     sw.innerHTML = SERVICIOS.map(function (x) {
