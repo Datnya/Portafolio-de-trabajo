@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Fondo oscuro de la presentación en video">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#242424"/>
+      <stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="78%" cy="48%" r="65%">
+      <stop stop-color="#424242" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#101010" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rejilla" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#fondo)"/>
+  <rect width="1280" height="720" fill="url(#luz)"/>
+  <rect width="1280" height="720" fill="url(#rejilla)"/>
+  <circle cx="1030" cy="350" r="245" fill="none" stroke="#fff" stroke-opacity=".1"/>
+  <circle cx="1030" cy="350" r="175" fill="none" stroke="#fff" stroke-opacity=".08"/>
+  <circle cx="1030" cy="350" r="100" fill="none" stroke="#fff" stroke-opacity=".07"/>
+  <path d="M720 350h80m460 0h20M1030 40v70m0 480v90" stroke="#fff" stroke-opacity=".12"/>
+</svg>

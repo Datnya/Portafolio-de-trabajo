@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="estilos.css?v=3" />
+  <link rel="stylesheet" href="estilos.css?v=4" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <!-- PostHog -->
   <script>
@@ -79,12 +79,21 @@
       <p class="lede">Te cuento cómo ayudo a las empresas a organizar su información, reducir tareas manuales y presentar mejor sus servicios en internet.</p>
     </div>
     <div class="demo-layout">
-      <div class="demo-video">
-        <video controls playsinline preload="metadata" poster="assets/datnya-servicios-portada.jpg" aria-label="Presentación de los servicios de Datnya Monzón">
+      <div class="demo-video" id="demoVideo">
+        <video id="demoPlayer" controls playsinline preload="metadata" poster="assets/datnya-servicios-portada.svg" aria-label="Presentación de los servicios de Datnya Monzón">
           <source src="assets/datnya-servicios-v1.mp4" type="video/mp4" />
           <track kind="captions" src="assets/datnya-servicios-v1.es.vtt" srclang="es" label="Español" />
           Tu navegador no puede reproducir este video.
         </video>
+        <button class="demo-play" id="demoPlay" type="button" aria-controls="demoPlayer" aria-label="Reproducir presentación de servicios, duración: un minuto y treinta y ocho segundos">
+          <span class="demo-play-copy">
+            <span class="demo-play-kicker">DESCUBRE CÓMO TRABAJO · 1:38</span>
+            <span class="demo-play-title">Menos tareas manuales. Más control para tu negocio.</span>
+          </span>
+          <span class="demo-play-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m8 5 11 7-11 7V5Z"/></svg>
+          </span>
+        </button>
       </div>
       <div class="demo-details">
         <p class="eyebrow">En el video</p>
@@ -288,5 +297,6 @@
 </div>
 
 <script src="sitio.js?v=9"></script>
+<script src="demo-video.js"></script>
 </body>
 </html>

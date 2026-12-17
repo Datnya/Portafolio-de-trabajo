@@ -319,9 +319,22 @@
           .demo-intro .lede{max-width:64ch}
           .demo-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(270px,.65fr);
                        gap:clamp(2rem,4vw,4rem);align-items:center}
-          .demo-video{aspect-ratio:16/9;background:var(--frame);border:1px solid var(--meta-200);
+          .demo-video{position:relative;aspect-ratio:16/9;background:var(--frame);border:1px solid var(--meta-200);
                       border-radius:14px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.12)}
           .demo-video video{width:100%;height:100%;display:block;object-fit:contain;background:var(--frame)}
+          .demo-play{display:none;position:absolute;inset:0;z-index:1;width:100%;height:100%;padding:clamp(1.1rem,4vw,2.4rem);
+                     border:0;background:linear-gradient(90deg,rgba(0,0,0,.28),transparent 80%);color:#fff;
+                     font:inherit;text-align:left;cursor:pointer;align-items:center;justify-content:space-between;gap:1rem}
+          .demo-video.is-ready .demo-play:not([hidden]){display:flex}
+          .demo-play-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:.75rem;max-width:34rem}
+          .demo-play-kicker{font-size:clamp(.66rem,1vw,.72rem);font-weight:700;letter-spacing:.12em;line-height:1.4}
+          .demo-play-title{max-width:22ch;font-size:clamp(1.15rem,2.55vw,2.1rem);font-weight:800;line-height:1.18;letter-spacing:-.02em}
+          .demo-play-icon{display:grid;place-items:center;flex:none;width:clamp(54px,6vw,76px);
+                          height:clamp(54px,6vw,76px);border-radius:50%;background:var(--delta);
+                          color:var(--frame);box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .2s ease}
+          .demo-play-icon svg{width:32px;height:32px;margin-left:3px}
+          .demo-play:hover .demo-play-icon{transform:scale(1.08)}
+          .demo-play:focus-visible{outline:3px solid #fff;outline-offset:-5px}
           .demo-details .eyebrow{margin-bottom:.8rem}
           .demo-list{margin:0 0 1.5rem;border-color:var(--meta-200)}
           .demo-list li{display:block;color:var(--meta-700);border-color:var(--meta-200);padding:.9rem 0}
@@ -458,6 +471,10 @@
           @media (max-width:680px){
             .demo-layout{gap:1.75rem}
             .demo-cta{width:100%;justify-content:center}
+            .demo-play{padding:1rem 1.15rem 2.25rem}
+            .demo-play-copy{gap:.45rem}
+            .demo-play-icon{width:50px;height:50px}
+            .demo-play-icon svg{width:24px;height:24px}
             .grid,.band-grid,.ev,.stats-grid,.res-list,.row2,.met-grid{grid-template-columns:1fr}
             /* Dos filas: identidad y redes arriba, navegación centrada debajo. */
             .nav-in{grid-template-columns:1fr auto;height:auto;padding-block:.7rem;gap:.5rem 1rem}
