@@ -111,6 +111,38 @@
       webLink: 'https://cryptosolutionslatam.com/'
     },
     {
+      id: 'abad-informes', cat: 'software', cliente: 'ABAD CDE', sector: 'Mantenimiento y sistemas de extracción',
+      titulo: 'ABAD Informes: automatización de informes técnicos',
+      resultado: 'De fotos por WhatsApp y documentos en Word a informes PDF revisados en un solo sistema.',
+      portada: 'assets/abad-preparar-informe.mp4',
+      alt: 'Panel de ABAD Informes con servicios pendientes de revisión',
+      logo: '',
+      tags: ['Software a medida', 'PWA', 'Informes PDF'],
+      reto: 'Los técnicos enviaban fotografías de cada intervención por WhatsApp. Después, la oficina debía encontrarlas, ordenar las evidencias por equipo y preparar manualmente el informe técnico en Word. Las correcciones y el estado de cada documento también requerían coordinación fuera de ese flujo.',
+      solucion: 'Desarrollé ABAD Informes, una aplicación web instalable que conecta la oficina con los técnicos de campo. Administración prepara y asigna el servicio; el técnico registra las fotografías de antes y después para cada equipo; y la oficina revisa, corrige y aprueba el resultado. El sistema genera el informe PDF con el formato corporativo de ABAD.',
+      funcionalidades: [
+        'Catálogo de clientes y locales, preparación y asignación de servicios',
+        'Captura guiada de fotografías antes y después por equipo',
+        'Borradores y sincronización al recuperar la conexión',
+        'Revisión, devolución y aprobación en el aplicativo',
+        'Generación de PDF corporativo para descargar o compartir'
+      ],
+      resultados: [
+        'Datos y evidencias organizados por servicio, local y equipo',
+        'Informes técnicos PDF generados desde un flujo común',
+        'Seguimiento de la revisión y las correcciones en un solo lugar',
+        'Uso adaptado a celulares y computadoras'
+      ],
+      evidencia: [
+        { src: 'assets/abad-preparar-informe.mp4', cap: 'Preparación del informe en oficina · datos de demostración', alt: 'Panel administrativo y preparación de un informe con cliente, local y equipos', horizontal: true },
+        { src: 'assets/abad-asignar-tecnico.mp4', cap: 'Asignación del servicio al técnico', alt: 'Formulario de ABAD Informes con la acción para asignar el servicio a un técnico', horizontal: true },
+        { src: 'assets/abad-servicio-asignado.mp4', cap: 'Servicio asignado en el celular', alt: 'Vista móvil del técnico con un servicio asignado y acceso al registro de fotos' },
+        { src: 'assets/abad-capturar-evidencias.mp4', cap: 'Captura guiada de evidencias', alt: 'Vista móvil con espacios para fotografías de antes y después y progreso del servicio' },
+        { src: 'assets/abad-enviar-consultar-pdf.mp4', cap: 'Envío a revisión y consulta de informes', alt: 'Vista móvil con evidencias completas, envío a revisión y consulta del historial de informes' },
+        { src: 'assets/abad-revisar-aprobar.mp4', cap: 'Revisión y aprobación en oficina', alt: 'Panel administrativo para abrir, revisar y aprobar un informe técnico', horizontal: true }
+      ]
+    },
+    {
       id: 'software', cat: 'software', cliente: 'Estacionamiento', sector: 'Movilidad urbana',
       titulo: 'Sistema de gestión para estacionamiento',
       resultado: 'El registro en papel pasó a ser digital, con tickets y reportes automáticos.',
