@@ -27,7 +27,7 @@
       id: 'logra', cat: 'web', cliente: 'Logra Consulting', sector: 'Gestión y consultoría en construcción',
       titulo: 'Desarrollo de página web profesional para consultora de construcción',
       resultado: 'De no tener presencia digital a contar con un sitio profesional que refleja la seriedad de la empresa.',
-      portada: 'assets/GIF 1 LOGRA.gif',
+      portada: 'assets/logra-1.mp4',
       alt: 'Portada del sitio web de Logra Consulting',
       logo: '',
       tags: ['Web', 'Diseño'],
@@ -35,11 +35,11 @@
       solucion: 'Diseñé y desarrollé desde cero una página web profesional alineada al branding de la empresa, con formulario de contacto, sección de blog para publicar contenido relevante del sector, y un diseño moderno adaptado a todos los dispositivos.',
       resultados: ['Presencia digital profesional desde cero', 'Diseño alineado al branding corporativo', 'Formulario de contacto integrado', 'Blog para contenido del sector', 'Sitio adaptado a computadoras y móviles'],
       evidencia: [
-        { src: 'assets/GIF 1 LOGRA.gif', cap: 'Portada y presentación de la empresa', alt: 'Vista de la portada del sitio web de Logra Consulting', horizontal: true },
-        { src: 'assets/GIF 2 LOGRA.gif', cap: 'Servicios y áreas de expertise', alt: 'Sección de servicios de Logra Consulting' },
-        { src: 'assets/GIF 3 LOGRA.gif', cap: 'Blog con contenido del sector', alt: 'Sección de blog del sitio web de Logra Consulting' },
-        { src: 'assets/GIF 4 LOGRA.gif', cap: 'Formulario de contacto', alt: 'Formulario de contacto integrado en el sitio' },
-        { src: 'assets/GIF 5 LOGRA.gif', cap: 'Diseño responsive y navegación', alt: 'Vista de la navegación y diseño adaptativo del sitio' }
+        { src: 'assets/logra-1.mp4', cap: 'Portada y presentación de la empresa', alt: 'Vista de la portada del sitio web de Logra Consulting', horizontal: true },
+        { src: 'assets/logra-2.mp4', cap: 'Servicios y áreas de expertise', alt: 'Sección de servicios de Logra Consulting' },
+        { src: 'assets/logra-3.mp4', cap: 'Blog con contenido del sector', alt: 'Sección de blog del sitio web de Logra Consulting' },
+        { src: 'assets/logra-4.mp4', cap: 'Formulario de contacto', alt: 'Formulario de contacto integrado en el sitio' },
+        { src: 'assets/logra-5.mp4', cap: 'Diseño responsive y navegación', alt: 'Vista de la navegación y diseño adaptativo del sitio' }
       ],
       webLink: 'https://lograconsulting.com/'
     },
@@ -47,7 +47,7 @@
       id: 'dream', cat: 'web', cliente: 'DreamExps', sector: 'Agencia de viajes',
       titulo: 'Catálogo de experiencias de viaje con reserva directa',
       resultado: 'Catálogo digital interactivo optimizado para cerrar ventas por WhatsApp.',
-      portada: 'assets/GIF 1 DREAM.gif',
+      portada: 'assets/dream-1.mp4',
       alt: 'Portada del sitio web de DreamExps',
       logo: '',
       tags: ['Web', 'Turismo'],
@@ -55,9 +55,9 @@
       solucion: 'Diseñé una página web con secciones de Inicio, Quiénes somos, Blog, Contacto y Servicios. Todo el sitio está estructurado y optimizado con llamadas a la acción (CTAs) para que los usuarios contraten los paquetes directamente vía WhatsApp.',
       resultados: ['Catálogo digital de paquetes de viaje', 'Múltiples CTAs estratégicos hacia WhatsApp', 'Secciones de Blog e información corporativa', 'Diseño atractivo para el sector turismo'],
       evidencia: [
-        { src: 'assets/GIF 1 DREAM.gif', cap: 'Portada y presentación', alt: 'Vista de la portada de DreamExps', horizontal: true },
-        { src: 'assets/GIF 2 DREAM.gif', cap: 'Paquetes y experiencias', alt: 'Sección de paquetes y experiencias de viaje' },
-        { src: 'assets/GIF 3 DREAM.gif', cap: 'Contacto y Blog', alt: 'Sección de contacto y blog' }
+        { src: 'assets/dream-1.mp4', cap: 'Portada y presentación', alt: 'Vista de la portada de DreamExps', horizontal: true },
+        { src: 'assets/dream-2.mp4', cap: 'Paquetes y experiencias', alt: 'Sección de paquetes y experiencias de viaje' },
+        { src: 'assets/dream-3.mp4', cap: 'Contacto y Blog', alt: 'Sección de contacto y blog' }
       ],
       webLink: 'https://dreamexps.com/'
     },
@@ -146,44 +146,44 @@
       id: 'software', cat: 'software', cliente: 'Estacionamiento', sector: 'Movilidad urbana',
       titulo: 'Sistema de gestión para estacionamiento',
       resultado: 'El registro en papel pasó a ser digital, con tickets y reportes automáticos.',
-      portada: 'assets/GIF estacionamiento pc.gif', alt: 'Demo del sistema de estacionamiento', logo: '', tags: ['Software'],
+      portada: 'assets/estacionamiento-pc.mp4', alt: 'Demo del sistema de estacionamiento', logo: '', tags: ['Software'],
       reto: 'El estacionamiento registraba manualmente el ingreso y salida de vehículos, lo que ocasionaba pérdida de información y dificultaba el control de los ingresos.',
       solucion: 'Desarrollé una aplicación personalizada para digitalizar todo el proceso de atención, desde el registro de vehículos hasta el control de pagos y reportes.',
       resultados: ['Registro digital de vehículos', 'Tickets automáticos', 'Control de ingresos en tiempo real'],
       evidencia: [
-        { src: 'assets/GIF estacionamiento pc.gif', cap: 'Adaptado para PC y dispositivos móviles', alt: 'Vista del sistema en computadora', horizontal: true },
-        { src: 'assets/GIF estacionamiento 1.gif', cap: 'Registro de ingreso', alt: 'Muestra del proceso de registro de vehículos' },
-        { src: 'assets/GIF estacionamiento 2.gif', cap: 'Gestión de tickets', alt: 'Muestra de la generación y gestión de tickets' },
-        { src: 'assets/GIF estacionamiento 3.gif', cap: 'Reportes y control', alt: 'Visualización de reportes de ingresos' }
+        { src: 'assets/estacionamiento-pc.mp4', cap: 'Adaptado para PC y dispositivos móviles', alt: 'Vista del sistema en computadora', horizontal: true },
+        { src: 'assets/estacionamiento-1.mp4', cap: 'Registro de ingreso', alt: 'Muestra del proceso de registro de vehículos' },
+        { src: 'assets/estacionamiento-2.mp4', cap: 'Gestión de tickets', alt: 'Muestra de la generación y gestión de tickets' },
+        { src: 'assets/estacionamiento-3.mp4', cap: 'Reportes y control', alt: 'Visualización de reportes de ingresos' }
       ]
     },
     {
       id: 'lavanderia', cat: 'software', cliente: 'Lavandería', sector: 'Servicios de lavado',
       titulo: 'Sistema de gestión para lavandería',
       resultado: 'El cuaderno y los papeles fueron reemplazados por un sistema digital que agilizó toda la operación.',
-      portada: 'assets/GIF lavanderia.gif', alt: 'Vista general del sistema de gestión para lavandería', logo: '', tags: ['Software'],
+      portada: 'assets/lavanderia.mp4', alt: 'Vista general del sistema de gestión para lavandería', logo: '', tags: ['Software'],
       reto: 'La lavandería registraba todo a mano en un cuaderno: clientes, horarios, peso de la ropa, pagos. Esto consumía demasiado tiempo y generaba acumulación de papeles todos los días, con riesgo constante de perder información.',
       solucion: 'Analicé el flujo de trabajo completo y desarrollé un software accesible desde PC y celular que permite registrar clientes, controlar ventas, dar seguimiento a pedidos en proceso y completados, generar tickets digitales (boletas de venta) y llevar un control detallado de los ingresos.',
       resultados: ['Registro digital de clientes y pedidos', 'Control de ventas e ingresos en tiempo real', 'Tickets digitales (boleta de venta)', 'Seguimiento de pedidos en proceso y realizados', 'Ahorro significativo de tiempo operativo'],
       evidencia: [
-        { src: 'assets/GIF lavanderia.gif', cap: 'Vista general del sistema', alt: 'Demostración del sistema de lavandería', horizontal: true },
-        { src: 'assets/GIF lavanderia 1.gif', cap: 'Registro y seguimiento de pedidos', alt: 'Muestra del registro y seguimiento de pedidos' },
-        { src: 'assets/GIF lavanderia 2.gif', cap: 'Control de ventas y tickets digitales', alt: 'Muestra del control de ventas y generación de tickets' }
+        { src: 'assets/lavanderia.mp4', cap: 'Vista general del sistema', alt: 'Demostración del sistema de lavandería', horizontal: true },
+        { src: 'assets/lavanderia-1.mp4', cap: 'Registro y seguimiento de pedidos', alt: 'Muestra del registro y seguimiento de pedidos' },
+        { src: 'assets/lavanderia-2.mp4', cap: 'Control de ventas y tickets digitales', alt: 'Muestra del control de ventas y generación de tickets' }
       ]
     },
     {
       id: 'platforms', cat: 'platforms', cliente: 'Consultora', sector: 'Servicios profesionales',
       titulo: 'Plataforma de gestión para consultoras',
       resultado: 'Clientes, proyectos y consultores centralizados en un solo lugar.',
-      portada: 'assets/GIF plataforma.gif', alt: 'Vista general de la plataforma de gestión para consultoras', logo: '', tags: ['Plataforma', 'Gestión'],
+      portada: 'assets/plataforma.mp4', alt: 'Vista general de la plataforma de gestión para consultoras', logo: '', tags: ['Plataforma', 'Gestión'],
       reto: 'La empresa gestionaba múltiples proyectos y consultores desde diferentes ubicaciones, lo que dificultaba conocer el avance real de cada servicio y centralizar toda la información.',
       solucion: 'Desarrollé una plataforma web totalmente personalizada para gestionar clientes, proyectos, consultores y el seguimiento de cada servicio desde un solo lugar y accesible desde cualquier dispositivo.',
       resultados: ['Control centralizado de todos los proyectos', 'Seguimiento en tiempo real'],
       evidencia: [
-        { src: 'assets/GIF plataforma.gif', cap: 'Vista general de la plataforma', alt: 'Demostración general de la plataforma de gestión para consultoras', horizontal: true },
-        { src: 'assets/GIF plataforma 1.gif', cap: 'Gestión de clientes y proyectos', alt: 'Demostración de la gestión de clientes y proyectos en la plataforma' },
-        { src: 'assets/GIF plataforma 2.gif', cap: 'Seguimiento de servicios', alt: 'Demostración del seguimiento de servicios en la plataforma' },
-        { src: 'assets/GIF plataforma 3.gif', cap: 'Control y reportes', alt: 'Demostración del control y reportes en la plataforma' }
+        { src: 'assets/plataforma.mp4', cap: 'Vista general de la plataforma', alt: 'Demostración general de la plataforma de gestión para consultoras', horizontal: true },
+        { src: 'assets/plataforma-1.mp4', cap: 'Gestión de clientes y proyectos', alt: 'Demostración de la gestión de clientes y proyectos en la plataforma' },
+        { src: 'assets/plataforma-2.mp4', cap: 'Seguimiento de servicios', alt: 'Demostración del seguimiento de servicios en la plataforma' },
+        { src: 'assets/plataforma-3.mp4', cap: 'Control y reportes', alt: 'Demostración del control y reportes en la plataforma' }
       ]
     },
     {
@@ -225,18 +225,78 @@
 
   var activo = 'web', filtro = 'todos';
 
+  /* Los videos solicitan su archivo solo cuando se acercan a la pantalla. */
+  function startVideo(video) {
+    if (!video.getAttribute('src')) video.src = video.dataset.src;
+    if (!video.paused) return;
+    var playing = video.play();
+    if (playing && playing.catch) playing.catch(function () {});
+  }
+
+  function updateVisibleVideos(entries) {
+    entries.forEach(function (entry) {
+      var video = entry.target;
+      if (entry.isIntersecting) startVideo(video);
+      else video.pause();
+    });
+  }
+  var mediaObserver = 'IntersectionObserver' in window
+    ? new IntersectionObserver(updateVisibleVideos, { rootMargin: '160px 0px', threshold: 0.01 }) : null;
+
+  function updateCaseVideos() {
+    var modal = $('#casoModal'), scrollArea = $('#casoModal .modal-content');
+    if (!modal || !scrollArea) return;
+    var root = scrollArea.getBoundingClientRect();
+    scrollArea.querySelectorAll('video[data-src]').forEach(function (video) {
+      var box = video.getBoundingClientRect();
+      if (modal.classList.contains('open') && box.top < root.bottom + 80 && box.bottom > root.top - 80) {
+        startVideo(video);
+      } else video.pause();
+    });
+  }
+
+  function watchVideos(container) {
+    if (!container) return;
+    if (container.id === 'casoCuerpo') { updateCaseVideos(); return; }
+    container.querySelectorAll('video[data-src]').forEach(function (video) {
+      if (mediaObserver) mediaObserver.observe(video);
+      else startVideo(video);
+    });
+  }
+
+  function unwatchVideos(container) {
+    if (!container) return;
+    container.querySelectorAll('video[data-src]').forEach(function (video) {
+      if (container.id !== 'casoCuerpo' && mediaObserver) mediaObserver.unobserve(video);
+      video.pause();
+    });
+  }
+
+  var caseScrollArea = $('#casoModal .modal-content');
+  if (caseScrollArea) caseScrollArea.addEventListener('scroll', updateCaseVideos, { passive: true });
+
+  function videoMarkup(src, alt, className, style) {
+    var vertical = /(?:estacionamiento-[1-3]|abad-servicio-asignado|abad-capturar-evidencias|abad-enviar-consultar-pdf)\.mp4$/.test(src);
+    return '<video' + (className ? ' class="' + className + '"' : '') +
+      ' data-src="' + src + '" poster="' + src.replace(/\.mp4$/, '.webp') +
+      '" width="' + (vertical ? 720 : 1280) + '" height="' + (vertical ? 1280 : 720) +
+      '" muted loop playsinline preload="none" loading="lazy" aria-label="' + esc(alt) + '"' +
+      (style || '') + '></video>';
+  }
+
   /* ---------- rejilla ---------- */
   function pintaRejilla() {
     var g = $('#rejilla'); if (!g) return;
+    unwatchVideos(g);
     g.innerHTML = PROYECTOS
       .filter(function (p) { return filtro === 'todos' || p.cat === filtro; })
       .map(function (p) {
         var portada = '';
         if (p.portada) {
           if (p.portada.endsWith('.mp4')) {
-            portada = '<video src="' + p.portada + '" autoplay muted loop playsinline preload="auto" aria-label="' + esc(p.alt) + '"></video>';
+            portada = videoMarkup(p.portada, p.alt, '', '');
           } else {
-            portada = '<img src="' + p.portada + '" alt="' + esc(p.alt) + '" />';
+            portada = '<img src="' + p.portada + '" loading="lazy" alt="' + esc(p.alt) + '" />';
           }
         } else {
           portada = '<div class="ph"><span>captura pendiente</span></div>';
@@ -250,6 +310,7 @@
           '<p class="card-abrir">' + (p.id === activo ? '✓ Caso abierto abajo' : 'Ver el caso →') + '</p>' +
           '</a>';
       }).join('');
+    watchVideos(g);
     revisaRail();
     reveal();
   }
@@ -257,13 +318,14 @@
   /* ---------- caso modal ---------- */
   function pintaCaso() {
     var c = PROYECTOS.filter(function (p) { return p.id === activo; })[0] || PROYECTOS[0];
+    unwatchVideos($('#casoCuerpo'));
     var ev = c.evidencia.length
       ? '<div class="ev" style="grid-template-columns: 1fr; margin-top:0;">' + c.evidencia.map(function (e) {
           var isHoriz = e.horizontal;
           var style = isHoriz ? ' style="aspect-ratio:16/9;object-fit:cover;max-height:none;height:auto;"' : '';
           var media = e.src.endsWith('.mp4') 
-            ? '<video class="media-zoom" src="' + e.src + '" autoplay muted loop playsinline preload="auto" aria-label="' + esc(e.alt) + '"' + style + '></video>'
-            : '<img class="media-zoom" src="' + e.src + '" alt="' + esc(e.alt) + '"' + style + ' />';
+            ? videoMarkup(e.src, e.alt, 'media-zoom', style)
+            : '<img class="media-zoom" src="' + e.src + '" loading="lazy" alt="' + esc(e.alt) + '"' + style + ' />';
           return '<figure>' + media + '<figcaption>' + esc(e.cap) + '</figcaption></figure>';
         }).join('') + '</div>'
       : '<div class="ev-none" style="margin-top:0;"><span>capturas de este proyecto · pendientes</span></div>';
@@ -291,7 +353,10 @@
     var modal = $('#casoModal');
     if (modal) {
       modal.classList.add('open');
+      var scrollArea = modal.querySelector('.modal-content');
+      if (scrollArea) scrollArea.scrollTop = 0;
       document.body.style.overflow = 'hidden';
+      watchVideos($('#casoCuerpo'));
     }
   }
 
@@ -300,6 +365,7 @@
     if (modal) {
       modal.classList.remove('open');
       document.body.style.overflow = '';
+      unwatchVideos($('#casoCuerpo'));
     }
   }
 
@@ -325,7 +391,7 @@
       id: 'software', pill: 'Software adaptado', eyebrow: 'Software adaptado',
       titulo: 'El proceso ya existe',
       desc: 'No te pido cambiar cómo trabajas: construyo el sistema alrededor de tu proceso y digitalizo justo donde hoy se pierde la información.',
-      media: 'assets/GIF estacionamiento pc.gif', tag: 'Estacionamiento · Movilidad',
+      media: 'assets/estacionamiento-pc.mp4', tag: 'Estacionamiento · Movilidad',
       incluye: [
         ['Registro digital', 'se acabó el papel'],
         ['Documentos automáticos', 'tickets y comprobantes'],
@@ -337,7 +403,7 @@
       id: 'platforms', pill: 'Plataformas', eyebrow: 'Plataformas digitales',
       titulo: 'Todo en un solo lugar',
       desc: 'Clientes, proyectos y equipo dejan de vivir en hojas sueltas y cadenas de correo. Una plataforma a tu medida, abierta desde donde estés.',
-      media: 'assets/GIF plataforma.gif', tag: 'Consultora · Servicios profesionales',
+      media: 'assets/plataforma.mp4', tag: 'Consultora · Servicios profesionales',
       incluye: [
         ['Gestión centralizada', 'clientes y proyectos'],
         ['Seguimiento en vivo', 'avance de cada servicio'],
@@ -353,13 +419,15 @@
     var v = SERVICIOS.filter(function (x) { return x.id === svcActivo; })[0];
     var media = $('#svcMedia'), cuerpo = $('#svcBody'), tag = $('#svcTag'), sw = $('#svcSwitch');
     if (!media || !cuerpo) return;
+    unwatchVideos(media);
 
     media.className = 'svc-media ' + (v.media ? 'con-video' : 'sin-video');
     media.innerHTML = v.media
       ? (v.media.endsWith('.mp4') 
-          ? '<video class="media-zoom" src="' + v.media + '" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>'
-          : '<img class="media-zoom" src="' + v.media + '" aria-hidden="true" />')
+          ? videoMarkup(v.media, v.titulo, 'media-zoom', '')
+          : '<img class="media-zoom" src="' + v.media + '" loading="lazy" aria-hidden="true" />')
       : '<p class="svc-word">' + esc(v.titulo) + '</p>';
+    watchVideos(media);
     tag.textContent = v.tag;
 
     cuerpo.innerHTML =
@@ -385,8 +453,6 @@
     cuerpo.style.opacity = '1'; cuerpo.style.transform = 'none';
     setTimeout(function(){ cuerpo.style.transition = ''; }, 500);
     
-    var vid = media.querySelector('video');
-    if (vid) vid.play().catch(function(e) { console.log('Autoplay preventions handled', e); });
   }
 
 
@@ -579,7 +645,7 @@
       var lbC = $('#lightboxContent');
       if (lb && lbC) {
         if (imgZoom.tagName === 'VIDEO') {
-          lbC.innerHTML = '<video src="' + imgZoom.getAttribute('src') + '" autoplay muted loop playsinline></video>';
+          lbC.innerHTML = '<video src="' + (imgZoom.getAttribute('src') || imgZoom.dataset.src) + '" autoplay muted loop playsinline></video>';
         } else {
           lbC.innerHTML = '<img src="' + imgZoom.getAttribute('src') + '" />';
         }
@@ -610,7 +676,7 @@
   /* ---------- Supabase Reseñas ---------- */
   const SUPABASE_URL = 'https://ovflbrrnqgmooutlukyf.supabase.co';
   const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im92ZmxicnJucWdtb291dGx1a3lmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjgxMzk1NzUsImV4cCI6MjA4MzcxNTU3NX0.8Rd22mCnCigBpFCaKZmj2F2q2bwHdM9nutb1hUMqUKM';
-  const sb = window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+  var sb = null;
   
   let currentReviewPage = 0;
   const REVIEWS_PER_PAGE = 3;
@@ -684,6 +750,28 @@
   reveal();
   [200, 800].forEach(function (d) { setTimeout(function () { reveal(); revisaRail(); marcaNav(); }, d); });
   
-  // Cargar reseñas
-  loadReviews();
+  // Las reseñas se solicitan cuando el visitante se acerca a esta sección.
+  function startReviews() {
+    var script = document.createElement('script');
+    script.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
+    script.async = true;
+    script.onload = function () {
+      if (!window.supabase) return;
+      sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      loadReviews();
+    };
+    document.head.appendChild(script);
+  }
+
+  var reviewsGrid = $('#reviewsGrid');
+  if (reviewsGrid && 'IntersectionObserver' in window) {
+    var reviewsObserver = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      reviewsObserver.disconnect();
+      startReviews();
+    }, { rootMargin: '700px 0px' });
+    reviewsObserver.observe(reviewsGrid);
+  } else if (reviewsGrid) {
+    startReviews();
+  }
 })();
