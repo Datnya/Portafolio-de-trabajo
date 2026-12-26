@@ -111,6 +111,30 @@
       webLink: 'https://cryptosolutionslatam.com/'
     },
     {
+      id: 'global-forex', cat: 'web', cliente: 'Global Forex', sector: 'Formación en trading',
+      titulo: 'Branding y sitio web para Global Forex',
+      resultado: 'De no tener marca ni presencia digital a contar con identidad visual y web propias.',
+      portada: 'assets/global-forex-portada.mp4',
+      alt: 'Inicio de Global Forex con su logotipo y un observatorio de mercados interactivo',
+      logo: '',
+      tags: ['Web', 'Branding', 'Identidad visual'],
+      reto: 'Global Forex no contaba con una identidad de marca ni con una página web. Necesitaba una presencia propia para presentar la empresa, explicar sus servicios de formación y facilitar el contacto con las personas interesadas.',
+      solucion: 'Diseñé su branding, incluyendo el logotipo, la selección tipográfica y el diseño de firma. Después diseñé y desarrollé su sitio web desde cero, aplicando la identidad visual en la navegación, las páginas de contenido y las interfaces interactivas.',
+      resultados: [
+        'Identidad visual propia con logotipo, tipografía y firma',
+        'Web para presentar la empresa y sus servicios de formación',
+        'Observatorio de mercados y simulador educativo integrados en el sitio',
+        'Recorridos de contacto con acceso directo a WhatsApp'
+      ],
+      evidencia: [
+        { src: 'assets/global-forex-portada.mp4', cap: 'Portada, marca y observatorio interactivo', alt: 'Inicio de Global Forex con el logotipo y cambios de mercado y periodo en el observatorio', horizontal: true },
+        { src: 'assets/global-forex-simulador.mp4', cap: 'Ejercicio educativo y simulador de escenarios', alt: 'Página de servicios con anatomía de una orden y simulador educativo de compra y venta', horizontal: true },
+        { src: 'assets/global-forex-identidad.mp4', cap: 'Identidad visual aplicada a Quiénes somos', alt: 'Logo, tipografía y páginas de misión y visión de Global Forex', horizontal: true },
+        { src: 'assets/global-forex-plataforma.mp4', cap: 'Presentación del acceso a clientes en la web', alt: 'Sección del sitio que presenta el acceso a clientes con el logo y la identidad visual', horizontal: true }
+      ],
+      webLink: 'https://www.globalforex.lat/'
+    },
+    {
       id: 'abad-informes', cat: 'software', cliente: 'ABAD CDE', sector: 'Mantenimiento y sistemas de extracción',
       titulo: 'ABAD Informes: automatización de informes técnicos',
       resultado: 'De fotos por WhatsApp y documentos en Word a informes PDF revisados en un solo sistema.',
