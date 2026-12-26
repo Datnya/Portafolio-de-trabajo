@@ -242,6 +242,16 @@
     }
   ];
 
+  var ORDEN_CASOS = [
+    'sello-nostra', 'procurement-hotelero', 'abad-informes',
+    'crypto-solutions-latam', 'platforms', 'lavanderia', 'software',
+    'dream', 'web', 'logra', 'global-forex'
+  ];
+  function posicionCaso(proyecto) {
+    var posicion = ORDEN_CASOS.indexOf(proyecto.id);
+    return posicion < 0 ? ORDEN_CASOS.length : posicion;
+  }
+
   var esc = function (t) { var d = document.createElement('div'); d.textContent = t == null ? '' : t; return d.innerHTML; };
   var $ = function (s) { return document.querySelector(s); };
   var $$ = function (s) { return [].slice.call(document.querySelectorAll(s)); };
@@ -314,6 +324,7 @@
     unwatchVideos(g);
     g.innerHTML = PROYECTOS
       .filter(function (p) { return filtro === 'todos' || p.cat === filtro; })
+      .sort(function (a, b) { return posicionCaso(a) - posicionCaso(b); })
       .map(function (p) {
         var portada = '';
         if (p.portada) {
@@ -526,6 +537,8 @@
     var b = r.querySelectorAll('.rail-btn');
     if (b[0]) b[0].disabled = g.scrollLeft <= 2;
     if (b[1]) b[1].disabled = g.scrollLeft >= g.scrollWidth - g.clientWidth - 2;
+    var hint = r.querySelector('.rail-hint');
+    if (hint && b[1]) hint.hidden = b[1].disabled;
   }
 
   /* ---------- aparición al hacer scroll ---------- */
@@ -566,6 +579,8 @@
     if ((t = e.target.closest('.filter'))) {
       filtro = t.dataset.f;
       $$('.filter').forEach(function (b) { b.classList.toggle('on', b === t); });
+      var rejilla = $('#rejilla');
+      if (rejilla) rejilla.scrollLeft = 0;
       pintaRejilla(); return;
     }
     if ((t = e.target.closest('.filtog'))) {
@@ -586,7 +601,8 @@
     }
     if ((t = e.target.closest('.rail-btn'))) {
       var g = $('#rejilla'), c = g.querySelector('.card');
-      var paso = (c ? c.getBoundingClientRect().width : 300) + 28;
+      var gap = parseFloat(getComputedStyle(g).gap) || 0;
+      var paso = (c ? c.getBoundingClientRect().width : 300) + gap;
       g.scrollBy({ left: paso * (+t.dataset.dir), behavior: reduce ? 'auto' : 'smooth' });
       setTimeout(revisaRail, 420); return;
     }
