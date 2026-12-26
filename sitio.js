@@ -411,40 +411,40 @@
   var SERVICIOS = [
     {
       id: 'web', pill: 'Páginas web', eyebrow: 'Páginas web',
-      titulo: 'Sitios que no envejecen',
-      desc: 'Rediseño el sitio completo y automatizo lo que hoy actualizas a mano —webinars, contenidos, formularios—. Deja de necesitarte cada semana.',
-      media: 'assets/apm-portada.mp4',
-      tag: 'APM Group · Normas ISO',
+      titulo: 'Presencia digital desde cero',
+      desc: 'Crypto Solutions Latam no tenía sitio web. Diseñé su identidad digital a partir de los logos del cliente, organicé los contenidos y desarrollé una web con acceso directo a WhatsApp.',
+      media: 'assets/crypto-portada.mp4',
+      tag: 'Crypto Solutions Latam',
       incluye: [
-        ['Diseño y desarrollo', 'desde cero'],
-        ['Automatizaciones', 'contenido que se actualiza solo'],
-        ['Adaptado a móvil', 'computadora y teléfono']
+        ['Diseño y contenidos', 'alineados con la marca'],
+        ['Contacto directo', 'accesos visibles a WhatsApp'],
+        ['Infraestructura', 'dominio, hosting y correos corporativos']
       ],
-      caso: 'web', casoLabel: 'Ver el caso de APM Group'
+      caso: 'crypto-solutions-latam', casoLabel: 'Ver el caso de Crypto Solutions Latam'
     },
     {
       id: 'software', pill: 'Software adaptado', eyebrow: 'Software adaptado',
-      titulo: 'El proceso ya existe',
-      desc: 'No te pido cambiar cómo trabajas: construyo el sistema alrededor de tu proceso y digitalizo justo donde hoy se pierde la información.',
-      media: 'assets/estacionamiento-pc.mp4', tag: 'Estacionamiento · Movilidad',
+      titulo: 'Del campo al informe, en un solo flujo',
+      desc: 'Para ABAD desarrollé una aplicación web instalable que conecta a los técnicos con la oficina: asignación de servicios, registro de evidencias, revisión y generación de informes PDF.',
+      media: 'assets/abad-preparar-informe.mp4', tag: 'ABAD Informes',
       incluye: [
-        ['Registro digital', 'se acabó el papel'],
-        ['Documentos automáticos', 'tickets y comprobantes'],
-        ['Control en tiempo real', 'ingresos y movimientos']
+        ['Servicios asignados', 'oficina y técnicos conectados'],
+        ['Evidencias ordenadas', 'fotografías antes y después'],
+        ['Informes PDF', 'revisados en el mismo sistema']
       ],
-      caso: 'software', casoLabel: 'Ver el caso del estacionamiento'
+      caso: 'abad-informes', casoLabel: 'Ver el caso de ABAD Informes'
     },
     {
       id: 'platforms', pill: 'Plataformas', eyebrow: 'Plataformas digitales',
-      titulo: 'Todo en un solo lugar',
-      desc: 'Clientes, proyectos y equipo dejan de vivir en hojas sueltas y cadenas de correo. Una plataforma a tu medida, abierta desde donde estés.',
-      media: 'assets/plataforma.mp4', tag: 'Consultora · Servicios profesionales',
+      titulo: 'La operación hotelera, en un solo lugar',
+      desc: 'Para HPG International desarrollé VAAK, una plataforma a medida que reúne proyectos hoteleros, proveedores, compras, facturación y seguimiento logístico en un único sistema.',
+      media: 'assets/vaak-proyectos.mp4', tag: 'VAAK · HPG International',
       incluye: [
-        ['Gestión centralizada', 'clientes y proyectos'],
-        ['Seguimiento en vivo', 'avance de cada servicio'],
-        ['Acceso multiusuario', 'desde cualquier dispositivo']
+        ['Proyectos y SPECs', 'información centralizada'],
+        ['Compras y proveedores', 'órdenes y facturación'],
+        ['Equipos y clientes', 'accesos según cada rol']
       ],
-      caso: 'platforms', casoLabel: 'Ver el caso de la consultora'
+      caso: 'procurement-hotelero', casoLabel: 'Ver el caso de VAAK'
     }
   ];
 
